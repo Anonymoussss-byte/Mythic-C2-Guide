@@ -46,7 +46,6 @@ cd Mythic
 If Docker is not already installed, review and run the Kali installer included in the cloned repository:
 
 ```bash
-less install_docker_kali.sh
 sudo ./install_docker_kali.sh
 ```
 
@@ -85,9 +84,6 @@ cp Mythic-C2-Guide/agents.sh Mythic-C2-Guide/c2.sh Mythic-C2-Guide/wrappers.sh .
 Review the scripts and their referenced repositories before running them:
 
 ```bash
-less agents.sh
-less c2.sh
-less wrappers.sh
 chmod +x agents.sh c2.sh wrappers.sh
 ./agents.sh
 ./c2.sh
